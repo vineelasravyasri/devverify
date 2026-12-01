@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DevVerify — Code Verification, Security & Voice Viva</title>
+<meta name="description" content="DevVerify audits AI-assisted code contributions, maps security findings to CWE/OWASP, runs voice-interactive code vivas, and records evidence for educators, developers, and hiring teams.">
+<meta property="og:title" content="DevVerify – Know whose code you're trusting"><meta property="og:description" content="Plagiarism, AI-code, security and quality checks in one tool, with verifiable certificates."><meta property="og:type" content="website"><meta name="theme-color" content="#4F46E5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l8 3v6c0 5-3.4 9-8 11-4.6-2-8-6-8-11V5z' fill='%234F46E5'/%3E%3Cpath d='M8.5 12l2.5 2.5 4.5-5' stroke='white' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="static/css/main.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="lgo" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9-8 11-4.6-2-8-6-8-11V5z" fill="currentColor"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+
+<!-- Marketing / Public Website -->
+<div id="site">
+<a class="skip" href="#features">Skip to content</a>
+<header class="nv"><div class="wrap nvi"><a class="lo" href="#/"><svg width="24" height="24"><use href="#lgo"/></svg>DevVerify</a>
+<nav class="nl" aria-label="Primary"><a href="#/" data-s="features">Features</a><a href="#/" data-s="how">How it works</a><a href="#/" data-s="who">Who it's for</a><a href="#/" data-s="learn">AI Learning</a><a href="#/" data-s="faq">FAQ</a></nav>
+<div class="nr"><button class="btn g" type="button" id="sThm" aria-label="Toggle theme">◐ Theme</button><a class="btn g" href="#/login">Log in</a><a class="btn" href="#/signup">Get started</a><button class="btn g burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button></div></div>
+<div class="mm" id="mm"><a href="#/" data-s="features">Features</a><a href="#/" data-s="how">How it works</a><a href="#/" data-s="who">Who it's for</a><a href="#/" data-s="learn">AI Learning</a><a href="#/" data-s="faq">FAQ</a><a class="btn" href="#/signup">Get started</a></div></header>
+<main>
+<div class="hero-bg"><section class="wrap lh"><div><span class="badge" style="margin-bottom:14px">Code verification, security analysis &amp; reasoning viva</span><h1>Scan code. <span class="gt">Predict it. Explain it. Verify it.</span></h1><p class="lead">DevVerify traces code evidence, flags AI-associated blocks for review, maps security risks to CWE/OWASP, and runs a voice-interactive code viva. It helps teams verify understanding—not blindly accuse authors.</p>
+<div class="row" style="margin-top:28px"><a class="btn lg" href="#/signup">Get started</a><button class="btn g lg" type="button" data-demo>Try live demo</button></div>
+<div class="trust"><span>Runs in your browser</span><span>SHA-256 verified</span><span>Appeals built in</span></div></div>
+<div class="card pv"><p class="mut" style="font-weight:700">Sample Live Passport</p><div class="hero"><div class="ring"><svg width="140" height="140"><circle class="trk" cx="70" cy="70" r="54" fill="none" stroke-width="14"/><circle cx="70" cy="70" r="54" fill="none" stroke="#15803D" stroke-width="14" stroke-linecap="round" stroke-dasharray="339.3" stroke-dashoffset="44"/></svg><b>88</b></div>
+<div class="bars"><h2>Verified High Integrity</h2><div class="bar"><span>Originality</span><u><i style="width:96%"></i></u><b>96</b></div><div class="bar"><span>Security</span><u><i style="width:85%"></i></u><b>85</b></div><div class="bar"><span>Quality</span><u><i style="width:90%"></i></u><b>90</b></div><div class="bar"><span>Human-written</span><u><i style="width:80%"></i></u><b>80</b></div></div></div>
+<div class="f" style="margin-top:16px"><b>Line 6: CWE-89 SQL Injection Risk</b> <span class="pill High">High</span><br>Use parameterized queries with placeholders instead of string concatenation.</div></div></section></div>
+
+<div class="wrap sbar rv"><div><b>5-in-1</b><span>checks in a single scan</span></div><div><b>CWE</b><span>mapped security findings</span></div><div><b>PDF</b><span>verifiable passports</span></div><div><b>0 uploads</b><span>analysis runs locally</span></div></div>
+
+<section class="sec alt c" id="features"><div class="wrap"><span class="kick">Features</span><h2>One scan, complete trust</h2><p>Everything you need to judge code on originality, safety and real understanding.</p><div class="g3" style="text-align:left">
+<div class="card rv"><div class="ic">🧬</div><h3>Plagiarism detection</h3><p>MOSS-style winnowing survives renamed variables, reordered functions and stripped comments.</p></div>
+<div class="card rv"><div class="ic">🌳</div><h3>AST structure analysis</h3><p>Parses real code structure to expose dead-code padding and reordering tricks.</p></div>
+<div class="card rv"><div class="ic">🤖</div><h3>AI Contribution Auditor</h3><p>Highlights code blocks with AI-like signals as review candidates, links nearby security findings to CWE/OWASP, and avoids treating detection scores as proof of authorship.</p></div>
+<div class="card rv"><div class="ic">🛡️</div><h3>CWE &amp; OWASP security</h3><p>Finds SQL injection, hard-coded secrets, unsafe deserialization and path traversal, with fixes.</p></div>
+<div class="card rv"><div class="ic">🧠</div><h3>Code Behaviour &amp; Reasoning Lab</h3><p>Record a predicted result, compare it with output observed in your own test run, and receive a focused debugging exercise.</p></div>
+<div class="card rv"><div class="ic">🎓</div><h3>Code Voice Viva</h3><p>The examiner speaks one code-specific question at a time, listens to your spoken answer, gives feedback, and creates a reviewable defense summary.</p></div>
+<div class="card rv"><div class="ic">📄</div><h3>Verifiable certificates</h3><p>Download a PDF passport with a SHA-256 fingerprint and QR code anyone can check.</p></div>
+<div class="card rv"><div class="ic">⚖️</div><h3>Class compare &amp; diff</h3><p>Compare a whole class at once and inspect matches in a side-by-side highlighted diff.</p></div>
+<div class="card rv"><div class="ic">🔁</div><h3>Evidence &amp; Audit Trail</h3><p>Record scan results, AI-assistance disclosures, viva answers, and review decisions. Scores support human review; they are never an automatic verdict.</p></div>
+<div class="card rv"><div class="ic">☁️</div><h3>Optional cloud sync</h3><p>Work offline by default, or connect your own server to share records across a team.</p></div></div></div></section>
+
+<section class="sec wrap c" id="how"><span class="kick">How it works</span><h2>From paste to proof in three steps</h2><p>No setup, no installs.</p><div class="steps">
+<div class="card rv"><div class="num">1</div><h3>Paste or upload code</h3><p class="mut">Python, JavaScript, Java, C and more are detected automatically.</p></div>
+<div class="card rv"><div class="num">2</div><h3>Get a Trust Score</h3><p class="mut">Originality, security, quality and human-authorship scores with line-level evidence.</p></div>
+<div class="card rv"><div class="num">3</div><h3>Share the passport</h3><p class="mut">Export a PDF certificate, run a viva, or file an appeal if the author disagrees.</p></div></div></section>
+
+<section class="sec alt c" id="ast"><div class="wrap"><span class="kick">Under the hood</span><h2>Why token matching alone isn't enough</h2><p>DevVerify reviews code structure, not just text.</p><div class="grid" style="text-align:left"><div class="card rv"><h3>AST canonicalization</h3><p class="mut">Functions are hashed by structure, so swapping their order produces the same canonical form.</p></div><div class="card rv"><h3>Dead-code &amp; obfuscation detection</h3><p class="mut">Statements after an unconditional <code>return</code>, <code>raise</code> or <code>break</code> are a classic trick to fool basic checkers. DevVerify catches them.</p></div></div></div></section>
+
+<section class="sec wrap c" id="who"><span class="kick">Who it's for</span><h2>Built for every role</h2><p>Each role gets its own dashboard and scoring weights.</p><div class="g3" style="text-align:left">
+<a class="card who rv" href="#/signup" data-role="teacher"><div class="ic">🏫</div><h3>Teachers &amp; universities</h3><p>Grade fairly, compare submissions across a class and defend decisions with evidence.</p><span class="mut">Sign up as a teacher →</span></a>
+<a class="card who rv" href="#/signup" data-role="developer"><div class="ic">💻</div><h3>Developers</h3><p>Check your own code for security holes and quality issues before you ship.</p><span class="mut">Sign up as a developer →</span></a>
+<a class="card who rv" href="#/signup" data-role="company"><div class="ic">🏢</div><h3>Companies &amp; hiring teams</h3><p>Verify candidate code samples and audit third-party or AI-generated contributions.</p><span class="mut">Sign up as a company →</span></a></div></section>
+
+<section class="sec alt c" id="learn"><div class="wrap"><span class="kick">Responsible Co-Piloting Certification</span><h2>Learn to debug and build with AI, honestly</h2><p>Students practise a proven debugging method and use AI assistants as tutors, not shortcuts.</p><div class="g3" style="text-align:left">
+<div class="card rv"><div class="ic">🐞</div><h3>Debugging method</h3><p>A 6-step routine with practice challenges: reproduce, isolate, hypothesise, fix and re-test.</p></div>
+<div class="card rv"><div class="ic">🧠</div><h3>AI debugging tools</h3><p>ChatGPT, Claude, Gemini, Cursor and more, with a prompt template that gets useful answers.</p></div>
+<div class="card rv"><div class="ic">⚡</div><h3>Responsible Co-Piloting Certification</h3><p>Learn secure prompting, vulnerability verification, effective debugging, testing, and transparent AI-use disclosure.</p></div></div></div></section>
+
+<section class="sec wrap" id="faq"><div style="text-align:center"><span class="kick">FAQ</span><h2>Questions, answered</h2><p class="mut">Still unsure? Use the contact form below.</p></div><div class="faq">
+<details><summary>Is a high AI-code score proof of cheating?</summary><p>No. Scores are evidence for a human to review, not a verdict. That is why DevVerify includes viva questions and an appeals workflow.</p></details>
+<details><summary>Is my code uploaded anywhere?</summary><p>By default analysis runs entirely in your browser and data is stored locally. Cloud sync is optional and goes only to a server you connect.</p></details>
+<details><summary>Which languages are supported?</summary><p>Python and JavaScript get full AST analysis. Java, C, C++ and others are covered by token-based and security checks.</p></details>
+<details><summary>How can someone verify a certificate?</summary><p>Each passport carries a SHA-256 fingerprint of the scanned code plus a QR code. Re-hashing the same code must reproduce the same value.</p></details>
+<details><summary>Does DevVerify teach students to use AI tools?</summary><p>Yes. The Learning Path covers a debugging method, compares popular AI tools for debugging and code generation, and shows how to disclose AI help honestly.</p></details>
+<details><summary>Can I export or delete my data?</summary><p>Yes. Open the command menu (<kbd>Ctrl</kbd>+<kbd>K</kbd>) inside the app to export a JSON backup or clear all local data.</p></details></div></section>
+
+<section class="wrap" id="contact"><div class="cta rv"><h2>Ready to trust your code?</h2><p>Create your account in under a minute.</p><a class="btn lg" href="#/signup">Get started</a></div>
+<div class="card" style="max-width:640px;margin:0 auto 56px"><h2>Contact us</h2><p class="mut" style="margin:0">Questions, collaboration or feedback.</p><form id="cf" novalidate><label>Name<input id="cfn" autocomplete="name"></label><label>Email<input id="cfe" type="email" autocomplete="email"></label><label>Message<textarea id="cfm" style="min-height:100px;font-family:inherit"></textarea></label><p class="err" id="cfx" role="alert"></p><button class="btn" type="submit" style="margin-top:12px">Send message</button></form></div></section>
+</main>
+
+<footer class="ft"><div class="wrap"><div class="ftg"><div><a class="lo" href="#/"><svg width="22" height="22"><use href="#lgo"/></svg>DevVerify</a><p class="mut" style="margin:8px 0 0;max-width:26em">Code integrity, plagiarism, AI-code and security analysis with verifiable certificates.</p></div>
+<div><h4>Product</h4><a href="#/" data-s="features">Features</a><a href="#/" data-s="learn">AI Learning</a><a href="#/" data-s="faq">FAQ</a></div>
+<div><h4>Get started</h4><a href="#/login">Log in</a><a href="#/signup">Sign up</a><a href="#/" data-demo>Live demo</a></div>
+<div><h4>Legal</h4><a href="#" data-legal="privacy">Privacy</a><a href="#" data-legal="terms">Terms</a><a href="#/" data-s="contact">Contact</a></div></div>
+<div class="fbot"><span class="mut">© 2026 DevVerify. All rights reserved.</span><span class="mut">Trust scores are indicators for human review, not final verdicts.</span></div></div></footer>
+</div>
+
+<div id="legalModal" class="modal-overlay hidden"><div class="modal-box legal"><div class="modal-header"><h2 id="lgT" style="margin:0"></h2><button class="btn g" id="lgX" type="button">Close</button></div><div class="modal-body" id="lgB"></div></div></div>
+<div id="cpModal" class="modal-overlay cp hidden"><div class="modal-box"><input id="cpIn" placeholder="Jump to a page or run an action…" aria-label="Command menu" autocomplete="off"><ul id="cpL"></ul></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Authentication -->
+<div id="auth" class="au hidden">
+<aside class="ab"><a class="lo" href="#/"><svg width="24" height="24"><use href="#lgo"/></svg>DevVerify</a><div><h2>Evidence, not an automated verdict.</h2><ul><li>AST Structure Parsing with Dead-Code Analysis</li><li>Winnowing with Dual-Pane visual diff</li><li>Dynamic viva questions & oral defense rubrics</li><li>Optional Flask + SQLite Backend Sync & Instant PDF Exports</li></ul></div><p>Dual-Mode Architecture: Works offline in-browser or connects to your central database.</p></aside>
+<main class="af"><form id="af" class="afi" novalidate>
+<a class="lo mlo" href="#/"><svg width="24" height="24"><use href="#lgo"/></svg>DevVerify</a>
+<h1 id="at"></h1><p class="mut" id="as" style="margin:0"></p>
+<div class="seg"><button type="button" id="tl">Sign in</button><button type="button" id="ts">Create account</button></div>
+<label>I am a</label><div class="seg" style="--n:3;margin-top:6px"><button type="button" data-pick="teacher">Teacher</button><button type="button" data-pick="developer">Developer</button><button type="button" data-pick="company">Company</button></div>
+<label id="fn">Full name<input id="nm" autocomplete="name" placeholder="Prof. Alan Turing"></label>
+<label>Email<input id="em" type="email" autocomplete="email" placeholder="you@university.edu"></label>
+<label>Password<input id="pw" type="password" autocomplete="current-password" placeholder="At least 6 characters"></label>
+<label id="orgLab"><span id="orgT">College or school</span><input id="org" placeholder="Department of Computer Science"></label>
+<p class="err" id="err" role="alert"></p>
+<button class="btn lg" id="sb" type="submit" style="margin-top:16px"></button>
+<p class="dv">or</p><button class="btn g lg" type="button" data-demo>Continue with a Demo Account</button>
+<p class="mut" style="text-align:center;margin-top:20px"><a href="#/">Back to home</a></p></form></main></div>
+
+<!-- Main Dashboard -->
+<div id="app" class="hidden"><div class="ap">
+<aside class="side" id="side"><a class="lo" href="#/app" style="padding:0 10px"><svg width="24" height="24"><use href="#lgo"/></svg>DevVerify</a><nav class="nav" id="nav" aria-label="Main"></nav>
+<div class="uc"><span class="av" id="av"></span><div><b id="un"></b><br><span class="mut" id="ur"></span></div></div></aside>
+<div><header class="tb"><button class="btn g ham" id="hm" type="button" aria-label="Open menu">Menu</button><h1 id="pt"></h1><span class="sp"></span>
+<button class="btn g s" id="syncBtn" type="button" title="Configure Cloud Sync"><span id="syncDot" style="color:#4F46E5">●</span> <span id="syncText">Local Mode</span></button>
+<button class="btn g" id="thm" type="button">Theme</button><button class="btn g no-print" id="out" type="button">Log out</button></header>
+<main class="content" id="main"></main></div></div></div>
+
+<!-- Dual-Pane Diff Modal -->
+<div id="diffModal" class="modal-overlay hidden">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div><h2 id="diffTitle" style="margin:0">Side-by-Side Winnowed Diff</h2><span class="mut" id="diffSub"></span></div>
+      <button class="btn g" id="closeDiff" type="button">Close</button>
+    </div>
+    <div class="modal-body" id="diffBody"></div>
+  </div>
+</div>
+
+<!-- Cloud Sync Modal -->
+<div id="syncModal" class="modal-overlay hidden">
+  <div class="modal-box" style="max-width:550px">
+    <div class="modal-header">
+      <div><h2 style="margin:0">Backend Server & Multi-User Sync</h2><span class="mut">Connect to the included Flask server for permanent storage</span></div>
+      <button class="btn g" id="closeSync" type="button">Close</button>
+    </div>
+    <div class="modal-body">
+      <label>Backend REST API Endpoint<input id="serverUrl" placeholder="http://127.0.0.1:5000" value="http://127.0.0.1:5000"></label>
+      <div class="row" style="margin-top:14px">
+        <button class="btn" id="testSync" type="button">Test Server Connection</button>
+        <button class="btn s" id="runSync" type="button">Sync Records to Cloud</button>
+      </div>
+      <div id="syncOutput" style="margin-top:14px"></div>
+      <div class="f" style="margin-top:14px">
+        <b>Run the included server:</b><br>
+        <code>python app.py</code> inside your project directory to activate local Flask + SQLite storage on port 5000.
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="static/js/app.js"></script>
+<script src="static/js/addons.js"></script>
+<!-- ===== DevVerify AI layer: assistant chatbot + AI suggestions ===== -->
+<link rel="stylesheet" href="static/css/chatbot.css">
+<script src="static/js/chatbot.js"></script>
+
+
+<!-- DevVerify: scan-linked, code-specific voice viva -->
+<link rel="stylesheet" href="static/css/viva.css">
+<div class="vv-overlay hidden" id="vvOverlay" role="dialog" aria-modal="true" aria-labelledby="vvTitle">
+ <section class="vv-box">
+  <header class="vv-head"><div><h2 id="vvTitle">DevVerify — Code Voice Viva</h2><span class="mut">A viva generated from the code you scanned, not a chatbot conversation</span></div><button class="btn g" id="vvClose" type="button">Close</button></header>
+  <div class="vv-body">
+   <div class="f"><b>Code-specific oral assessment</b><br><span class="mut">Run a code scan first. Questions are selected from the scanned code's functions, loops, input handling and security signals. The browser speaks the question and listens to your answer; local rules provide basic feedback without a chat interface or AI server.</span></div>
+   <label>Scanned code<textarea id="vvCode" spellcheck="false" readonly placeholder="Run a scan first. The scanned code will appear here."></textarea></label>
+   <div class="row"><label style="flex:1">Viva focus<select id="vvFocus"><option value="balanced">Logic, functions, complexity & testing</option><option value="security">Security & vulnerabilities</option><option value="debugging">Debugging & edge cases</option><option value="understanding">Explain the scanned code</option></select></label><label style="flex:1">Questions<select id="vvCount"><option value="5">5 questions</option><option value="8">8 questions</option><option value="10">10 questions</option></select></label></div>
+   <div class="row"><button class="btn" id="vvStart" type="button">Start Viva</button><button class="btn g" id="vvEnd" type="button" disabled>Finish &amp; Save</button><button class="btn s" id="vvSpeak" type="button" disabled>🎙 Answer by voice</button><button class="btn g" id="vvStopVoice" type="button" disabled>Stop listening</button><span class="vv-status" id="vvStatus" role="status"></span></div>
+   <div class="vv-progress"><span id="vvProgress"></span></div>
+   <section class="vv-question" aria-live="polite"><div class="mut" id="vvCounter">Ready when you are</div><h3 id="vvQuestion">Run a scan, then start your code viva.</h3><p class="mut" id="vvQuestionHint">Each question is based on patterns found in the scanned code.</p></section>
+   <label>Your answer<textarea id="vvAnswer" style="min-height:90px" placeholder="Click Answer by voice or type your explanation..." disabled></textarea></label>
+   <div class="row"><button class="btn" id="vvSend" type="button" disabled>Submit answer</button><button class="btn s" id="vvSkip" type="button" disabled>Skip question</button><button class="btn g" id="vvRepeat" type="button" disabled>🔊 Repeat question</button></div>
+   <div id="vvFeedback" class="vv-feedback" hidden></div><div id="vvSummary"></div>
+   <details style="margin-top:18px"><summary style="cursor:pointer;font-weight:700">Viva evidence / audit log</summary><div id="vvAudit"></div><button class="btn g" id="vvExport" type="button" style="margin-top:10px">Export audit log JSON</button></details>
+  </div>
+ </section>
+</div>
+<script src="static/js/viva.js"></script>
+</body>
+</html>
