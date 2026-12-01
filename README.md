@@ -2,7 +2,7 @@
 
 Code verification, security analysis and voice viva in one web tool.
 It gives **evidence** about code originality and understanding, not an automated verdict.
-
+**Author:** Vineela Sravya Sri Magaapu, International Institute of Technology and Sciences, Rajahmundry
 ## Problem
 
 Students and developers can paste code they cannot explain. DevVerify scans the code
@@ -107,4 +107,4 @@ folder `/docs`. The Pages version has no backend, so it runs in Local Mode.
 
 ## License
 
-Add a license of your choice (for example MIT) before sharing publicly.
+MIT License. See the LICENSE file.
