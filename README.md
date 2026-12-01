@@ -96,7 +96,14 @@ folder `/docs`. The Pages version has no backend, so it runs in Local Mode.
 
 ## Screenshots
 
-Add 3-4 images to `screenshots/` (home, scan, viva, certificate) and link them here.
+
+| Home | Scan result |
+|---|---|
+| ![Home](screenshots/home.png) | ![Scan](screenshots/scan.png) |
+
+| Voice viva | Certificate |
+|---|---|
+| ![Viva](screenshots/viva.png) | ![Certificate](screenshots/certificate.png) |
 
 ## License
 
